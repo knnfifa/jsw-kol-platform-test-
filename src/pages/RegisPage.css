@@ -1,0 +1,502 @@
+/* REGISTER PAGE */
+
+.register-page {
+  min-height: 100vh;
+  display: flex;
+
+  overflow: hidden;
+
+  font-family:
+    'Nunito',
+    'Sarabun',
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    sans-serif;
+
+  color: rgb(22, 26, 46);
+}
+ 
+ 
+/* LEFT SIDE */
+
+ 
+ 
+/* RIGHT SIDE */
+ 
+.register-section { 
+  position: relative; 
+  width: 50%; 
+  min-height: 100vh; 
+  padding: 52px; 
+  box-sizing: border-box; 
+  background: rgb(238, 233, 255); 
+  display: flex; 
+  flex-direction: column; 
+  overflow-y: auto;
+  overflow: visible;
+} 
+ 
+ 
+/* REGISTER CONTENT */
+ 
+.register-content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  position: relative;
+  top: auto;
+  padding-top: 1px;
+  box-sizing: border-box;
+}
+ 
+ 
+/* PAGE HEADING */
+ 
+.register-page-heading { 
+  width: 468px; 
+  max-width: 100%; 
+  margin: 0 auto 14px; 
+  text-align: center; 
+} 
+ 
+.register-page-heading h1 { 
+  margin: 0; 
+ 
+  font-size: 27px; 
+  font-weight: 700; 
+  line-height: 32.4px; 
+  letter-spacing: -0.5px; 
+ 
+  color: rgb(22, 26, 46); 
+} 
+
+
+ 
+ 
+/* REGISTER CARD */
+ 
+.register-card {
+  width: min(468px, 100%);
+
+  min-height: 700.5px;
+  height: auto;
+
+  padding: 34px 36px 28px;
+  box-sizing: border-box;
+
+  border: 1px solid #eceef4;
+  border-radius: 14px;
+
+  background: #fff;
+
+  box-shadow: 0 14px 36px rgba(16, 24, 40, 0.1);
+}
+ 
+ 
+/* CARD DESCRIPTION */
+ 
+.register-card-head { 
+  width: 100%; 
+  margin-bottom: 18px; 
+} 
+ 
+.register-description { 
+  margin: 0; 
+  font-size: 13px; 
+  color: rgb(137, 144, 168); 
+} 
+ 
+ 
+/* REGISTER FORM */
+ 
+.register-form-fields { 
+  display: grid; 
+ 
+  grid-template-columns: minmax(0, 1fr); 
+ 
+  row-gap: 13px; 
+  column-gap: 13px; 
+ 
+  width: 100%; 
+  min-width: 0; 
+ 
+  margin-top: 0; 
+} 
+ 
+ 
+/* NAME + LAST NAME */
+ 
+.register-name-row { 
+  display: grid; 
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); 
+ 
+  column-gap: 14px; 
+  row-gap: 14px; 
+ 
+  width: 100%; 
+  min-width: 0; 
+} 
+ 
+ 
+/* FORM GROUP */
+ 
+.register-form-group { 
+  width: 100%; 
+  min-width: 0; 
+} 
+ 
+.register-form-group label { 
+  display: block; 
+ 
+  margin-bottom: 7px; 
+ 
+  font-family: 
+    'Nunito', 
+    'Sarabun', 
+    system-ui, 
+    -apple-system, 
+    'Segoe UI', 
+    sans-serif; 
+ 
+  font-size: 12px; 
+  font-weight: 600; 
+ 
+  color: rgb(75, 81, 104); 
+} 
+ 
+ 
+/* INPUT */
+ 
+.register-input-wrapper { 
+  position: relative; 
+ 
+  width: 100%; 
+  min-width: 0; 
+  height: 45px; 
+ 
+  display: flex; 
+  align-items: center; 
+  gap: 10px; 
+ 
+  padding: 0 12px; 
+  box-sizing: border-box; 
+ 
+  border: 1px solid rgb(226, 229, 238); 
+  border-radius: 10px; 
+ 
+  background: rgba(255, 255, 255, 0.62); 
+} 
+ 
+.register-input-wrapper input { 
+  flex: 1; 
+  min-width: 0; 
+  height: 100%; 
+ 
+  padding: 0; 
+ 
+  border: 0; 
+  outline: 0; 
+ 
+  background: transparent; 
+ 
+  color: rgb(22, 26, 46); 
+ 
+  font-size: 13px; 
+} 
+ 
+.register-input-wrapper select { 
+  flex: 1; 
+  min-width: 0; 
+  height: 100%; 
+ 
+  padding: 0; 
+ 
+  border: 0; 
+  outline: 0; 
+ 
+  background: transparent; 
+ 
+  color: rgb(22, 26, 46); 
+ 
+  font-size: 13px; 
+ 
+  cursor: pointer; 
+} 
+ 
+.register-input-wrapper select.placeholder { 
+  color: rgb(165, 171, 192); 
+} 
+ 
+.register-input-wrapper input::placeholder { 
+  color: rgb(137, 144, 168); 
+} 
+ 
+ 
+/* INPUT ICON */
+ 
+.register-input-icon { 
+  width: 17px; 
+  height: 17px; 
+ 
+  flex-shrink: 0; 
+ 
+  color: rgb(137, 144, 168); 
+} 
+ 
+ 
+/* PASSWORD EYE */
+ 
+.register-password-toggle { 
+  flex-shrink: 0; 
+ 
+  width: 17px; 
+  height: 17px; 
+ 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+ 
+  padding: 0; 
+ 
+  border: 0; 
+  background: transparent; 
+ 
+  color: rgb(137, 144, 168); 
+ 
+  cursor: pointer; 
+} 
+ 
+.register-password-toggle svg { 
+  width: 17px; 
+  height: 17px; 
+} 
+ 
+ 
+/* PASSWORD HINT */
+
+.password-hint { 
+  display: block; 
+ 
+  margin-top: 5px; 
+ 
+  font-size: 11px; 
+  color: rgb(137, 144, 168); 
+} 
+ 
+ 
+/* SHIELD BLOCK */
+
+.register-approval { 
+  width: 100%; 
+  min-height: 56.5px; 
+ 
+  display: flex; 
+  align-items: flex-start; 
+  gap: 8px; 
+ 
+  padding: 10px 12px; 
+  box-sizing: border-box; 
+ 
+  border: 1px solid rgb(226, 229, 238); 
+  border-radius: 10px; 
+ 
+  background: rgb(245, 246, 251); 
+ 
+  line-height: 17.25px; 
+} 
+ 
+.register-approval-icon { 
+  width: 17px; 
+  height: 17px; 
+ 
+  flex-shrink: 0; 
+ 
+  margin-top: 1px; 
+ 
+  color: rgb(137, 144, 168); 
+} 
+ 
+.register-approval span { 
+  flex: 1; 
+ 
+  font-size: 11.5px; 
+  line-height: 17.25px; 
+ 
+  color: rgb(75, 81, 104); 
+} 
+ 
+ 
+/* CREATE ACCOUNT BUTTON */
+ 
+.register-submit-button { 
+  width: 100%; 
+  height: 45px; 
+ 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  gap: 8px; 
+ 
+  border: 0; 
+  border-radius: 999px; 
+ 
+  background: rgb(109, 94, 252); 
+  color: #fff; 
+ 
+  font-family: 
+    'Nunito', 
+    'Sarabun', 
+    system-ui, 
+    -apple-system, 
+    'Segoe UI', 
+    sans-serif; 
+ 
+  font-size: 13px; 
+  font-weight: 700; 
+ 
+  cursor: pointer; 
+  text-decoration: none; 
+ 
+  box-shadow: 0 5px 16px #6d5efc59; 
+ 
+  transition: 
+    background 0.14s, 
+    transform 0.14s; 
+} 
+ 
+.register-submit-button:hover { 
+  background: rgb(94, 79, 235); 
+  transform: translateY(-1px); 
+} 
+ 
+ 
+/* LOGIN LINK */
+ 
+.register-login-link { 
+  width: 100%; 
+ 
+  margin-top: 24px; 
+  margin-bottom: 0; 
+ 
+  padding-top: 10px; 
+ 
+  border-top: 1px solid rgb(236, 238, 244); 
+ 
+  text-align: center; 
+ 
+  font-size: 11.5px; 
+  color: rgb(137, 144, 168); 
+} 
+ 
+.register-login-link a { 
+  color: rgb(74, 59, 214); 
+ 
+  font-weight: 600; 
+ 
+  text-decoration: none; 
+} 
+ 
+ 
+/* MOBILE */
+ 
+@media (max-width: 1024px) { 
+ 
+  .register-page { 
+    display: block; 
+ 
+    width: 100%; 
+    height: 100svh; 
+ 
+    overflow-x: hidden; 
+    overflow-y: auto; 
+ 
+    scroll-snap-type: y mandatory; 
+    scroll-behavior: smooth; 
+ 
+    -webkit-overflow-scrolling: touch; 
+  } 
+ 
+ 
+  /* PAGE 1 - LEFT */
+ 
+  .register-page .login-left { 
+    position: relative; 
+ 
+    width: 100%; 
+    height: 100svh; 
+    min-height: 100svh; 
+ 
+    padding: 26px 18px 86px; 
+    box-sizing: border-box; 
+ 
+    scroll-snap-align: start; 
+    scroll-snap-stop: always; 
+  } 
+ 
+ 
+  /* PAGE 2 - REGISTER */
+ 
+  .register-section { 
+    position: relative; 
+ 
+    width: 100%; 
+ 
+    height: auto; 
+    min-height: 100svh; 
+ 
+    padding: 40px 14px 72px; 
+    box-sizing: border-box; 
+ 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+ 
+    scroll-snap-align: start; 
+  } 
+ 
+  .register-content { 
+    position: relative; 
+    top: auto; 
+ 
+    flex: none; 
+ 
+    width: 100%; 
+    max-width: 468px; 
+ 
+    margin: 0; 
+ 
+    box-sizing: border-box; 
+  } 
+ 
+ 
+  /* HEADING */
+ 
+  .register-page-heading { 
+    width: 100%; 
+ 
+    margin: 0 0 14px; 
+ 
+    text-align: center; 
+  } 
+ 
+  .register-page-heading h1 { 
+    margin: 0; 
+ 
+    font-size: 27px; 
+    line-height: 32.4px; 
+  } 
+ 
+ 
+  /* CARD */
+ 
+  .register-card { 
+    width: 100%; 
+    height: auto; 
+    min-height: 0; 
+ 
+    box-sizing: border-box; 
+  } 
+}
