@@ -9,7 +9,14 @@ Frontend UI for the JSW KOL Platform.
 
 ## Installation
 
-Clone the repository and install dependencies:
+Clone the repository:
+
+```bash
+git clone https://github.com/knnfifa/jsw-kol-platform-test-.git
+cd jsw-kol-platform-test-
+```
+
+Install dependencies:
 
 ```bash
 npm install
